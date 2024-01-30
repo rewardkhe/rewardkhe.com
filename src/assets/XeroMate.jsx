@@ -28,13 +28,16 @@ export function XeroMate() {
                                 <div className="card-6">Average payment amount</div>
                             </div>
                     </div>
-                    <div className="row"></div>
+                    <div className="main-cards"> 
+                        <div className="mcard-1"> Account performance chart </div>
+
+                    </div>
                     <div className="row"></div>
                 </div>
 
-                <div className="column3">
-                    <div className="row"><strong><a>Stan Pilkadris</a></strong></div>
-                    <div className="row"></div>
+                <div className="p-card">
+                    <div className="prow-1"><strong><a>Stan Pilkadris</a></strong><br/>Profile</div>
+                    <div className="prow-2"></div>
                     <div className="row"></div>
                     <div className="row"></div>
                     <div className="row"></div>

@@ -1,11 +1,12 @@
 .flexbox {
     font-size: large;
+    /* font-weight: bold; */
     display: flex;
-    height: 85vh;
+    height: 80%;
     border: 0.2em solid rgb(0, 128, 122);
     background: rgb(255, 255, 255);
     font-family: Helvetica, sans-serif;
-    color: black;
+    /* color: black; */
 }
 
 .xeroMateContainer .sidebar-clmn {
@@ -14,31 +15,30 @@
     justify-items: end;
     height: 85vh;
     flex: 1;
-    background-color: rgb(227, 227, 227);
+    background-color: #181D19;
+    color: rgb(255, 255, 255);
     justify-content: flex-end;
     align-items: flex-end;
+}
+
+.xeroMateContainer .sidebar-clmn {
+    a { color:rgb(235, 235, 235) ; } 
+}
+.xeroMateContainer .sidebar-clmn {
+    a:hover { color:rgb(98, 255, 127) ; font-weight: bold; } 
 }
 
 .xeroMateContainer .sidebar-clmn .s-clmn5 {
     a {color:red ; font-weight: bold; } 
 }
 
-
-
 .xeroMateContainer .dashboard-clmn .title:hover {
     color:#0084ff ; cursor: default;
 }
 
-/*
-color: red; 
-    display: flex;
-    align-items: flex-end;
-    align-self: flex-end;
-*/
-
 .xeroMateContainer .dashboard-clmn {
     flex: 4;
-    background-color: rgb(183, 183, 183);
+    background-color: #F2F3F5 ;
     padding: 0 1em;
 }
 
@@ -51,9 +51,14 @@ hr {
     margin: 0.5em 0;
 }
 
-.xeroMateContainer .column3 {
+.xeroMateContainer .p-card {
     flex: 1;
-    background-color: rgb(183, 183, 183);
+    background-color: #ececf2;
+    text-align: left;
+}
+
+.xeroMateContainer .p-card > div {
+    padding-left: 2em;
 }
 
 .card-row{
@@ -67,13 +72,13 @@ hr {
 }
 
 .grid-cards > div {
-    background-color: #a3a3a3;
+    background-color: #ffffff;
     padding: 1em;
     border-bottom: 0.2em solid transparent;
 }
 
 .grid-cards > div:hover {
-    background-color: #c5c5c5;
+    background-color: #ebf3ff;
     border-bottom: 0.2em solid #0084ff;
     border-color: #0084ff;
     padding: 1em;
@@ -91,5 +96,32 @@ hr {
 .xeroMateContainer a:hover {
   color: rgb(0, 0, 0);
   border-bottom: 0.3em solid rgb(0, 132, 255);
-    cursor: pointer;
+#ebf3ff    cursor: pointer;
 }
+
+.main-cards {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 1em;
+       margin-left: 12px;
+
+}
+
+.main-cards > div {
+    background-color: white;
+    padding: 5em 1em 5em 1em;
+    margin: 1em 0em 0em 0em;
+    border-bottom: 0.2em solid transparent;
+
+}
+
+.main-cards > div:hover {
+    background-color: #ebf3ff;
+    border-bottom: 0.2em solid #0084ff;
+}
+
+.mcard-1{
+    text-align: center;
+}
+
+
