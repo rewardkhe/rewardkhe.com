@@ -1,0 +1,70 @@
+.flexbox {
+    font-size: large;
+    display: flex;
+    height: 85vh;
+    border: 0.5em solid black;
+    background: black;
+    font-family: Helvetica, sans-serif;
+    color: black;
+}
+
+.xeroMateContainer .sidebar-clmn {
+    padding: 0 1em;
+    text-align: left;
+    justify-items: end;
+    height: 85vh;
+    flex: 1;
+    background-color: rgb(227, 227, 227);
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.xeroMateContainer .sidebar-clmn .d-clmn5 {
+    color:red ;
+    align-items: end;
+}
+
+/*
+color: red; 
+    display: flex;
+    align-items: flex-end;
+    align-self: flex-end;
+*/
+.xeroMateContainer .dashboard-clmn {
+    flex: 4;
+    background-color: rgb(183, 183, 183);
+}
+
+.xeroMateContainer .column3 {
+    flex: 1;
+    background-color: rgb(183, 183, 183);
+}
+
+.card-row{
+    margin-left: 12px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 1em;
+}
+
+.grid-cards > div {
+    background-color: #a3a3a3;
+    padding: 1em;
+}
+
+
+/* 
+a {
+  font-weight: normal;
+  color: #000000;
+  text-decoration: none;
+  border: 0px solid transparent;
+
+}
+a:hover {
+  color: rgb(0, 0, 0);
+  border-bottom: 0px solid rgb(0, 0, 0);
+} */

@@ -9,6 +9,7 @@ import { Flatmates } from './assets/FlatmatesListingTracker'
 import { SudokuSolver } from './assets/SudokuSolver'
 import { TicTacToe } from './assets/TicTacToe'
 import { WebSocketApp } from './assets/WebSocketApp'
+import { XeroMate } from './assets/XeroMate'
 
 import { Footer } from './assets/Footer'
 import { Home } from './assets/Home'
@@ -36,6 +37,7 @@ return(
       <Route path="/work/flatmates-listing-tracker" element = {<Flatmates/>} />
       <Route path="/work/Tic-Tac-Toe" element = {<TicTacToe/>} />
       <Route path="/work/web-socket-app" element = {<WebSocketApp/>} />
+      <Route path="/work/Xero-Mate" element = {<XeroMate/>} />
 
 
 
