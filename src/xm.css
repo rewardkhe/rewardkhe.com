@@ -2,8 +2,8 @@
     font-size: large;
     display: flex;
     height: 85vh;
-    border: 0.5em solid black;
-    background: black;
+    border: 0.2em solid rgb(0, 128, 122);
+    background: rgb(255, 255, 255);
     font-family: Helvetica, sans-serif;
     color: black;
 }
@@ -19,9 +19,14 @@
     align-items: flex-end;
 }
 
-.xeroMateContainer .sidebar-clmn .d-clmn5 {
-    color:red ;
-    align-items: end;
+.xeroMateContainer .sidebar-clmn .s-clmn5 {
+    a {color:red ; font-weight: bold; } 
+}
+
+
+
+.xeroMateContainer .dashboard-clmn .title:hover {
+    color:#0084ff ; cursor: default;
 }
 
 /*
@@ -30,9 +35,20 @@ color: red;
     align-items: flex-end;
     align-self: flex-end;
 */
+
 .xeroMateContainer .dashboard-clmn {
     flex: 4;
     background-color: rgb(183, 183, 183);
+    padding: 0 1em;
+}
+
+.xeroMateContainer .dashboard-clmn .rows {
+    text-align: left;
+    font-weight: bold;
+}
+hr {
+    border: 0.1em solid #555555;
+    margin: 0.5em 0;
 }
 
 .xeroMateContainer .column3 {
@@ -53,18 +69,27 @@ color: red;
 .grid-cards > div {
     background-color: #a3a3a3;
     padding: 1em;
+    border-bottom: 0.2em solid transparent;
+}
+
+.grid-cards > div:hover {
+    background-color: #c5c5c5;
+    border-bottom: 0.2em solid #0084ff;
+    border-color: #0084ff;
+    padding: 1em;
 }
 
 
-/* 
-a {
-  font-weight: normal;
+.xeroMateContainer a {
+  font-weight: bold;
   color: #000000;
   text-decoration: none;
   border: 0px solid transparent;
+    cursor: pointer;
 
 }
-a:hover {
+.xeroMateContainer a:hover {
   color: rgb(0, 0, 0);
-  border-bottom: 0px solid rgb(0, 0, 0);
-} */
+  border-bottom: 0.3em solid rgb(0, 132, 255);
+    cursor: pointer;
+}
