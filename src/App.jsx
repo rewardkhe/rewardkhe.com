@@ -45,6 +45,7 @@ return(
 
       <Route/>
     </Routes>
+
  <Footer />
     </>
    )
