@@ -33,7 +33,7 @@ a {
 }
 a:hover {
   color: rgb(0, 178, 184);
-  border-bottom: 3px solid rgb(62, 249, 255);
+  /* border-bottom: 3px solid rgb(62, 249, 255); */
 }
 
 body {  

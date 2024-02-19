@@ -2,9 +2,8 @@ export function Footer(){
     return (
 <><footer>
     
-    <p>This page has been accessed <img src="http://stuff.mit.edu/cgi/counter/rewardkhe"/> times since February 15, 2024 at an average rate of at least <img src="http://stuff.mit.edu/cgi/perday/rewardkhe"/> hits per day </p>
-
- <div className="contact">
+    <p>This page has been accessed <img src="http://stuff.mit.edu/cgi/counter/rewardkhe"/> times since February 15, 2024 at an average rate of at least <img src="http://stuff.mit.edu/cgi/perday/rewardkhe"/> hits per day</p>
+     <div className="contact">
         
         <li><a href="https://github.com/rewardkhe"> Github</a> </li>
         <li><a href="https://www.linkedin.com/in/reward-khe/"> Linkedin </a></li>
