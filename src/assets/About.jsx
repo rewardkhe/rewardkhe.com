@@ -1,7 +1,7 @@
 export function About(){
     return(
         <> 
-         <h2> Be right back🚧</h2>
+         <h3> Be right back🚧</h3>
          </>
     )
 

@@ -25,7 +25,7 @@ export function Home(){
     </div> 
     <div className="intro-2">
     <h3> Notable projects </h3>
-        <div className="carousel">
+        <div className="carousel" >
         <Link to = "work/Xero-Mate">  <div> <h3>Xero Mate</h3> <img src = '/xeromate.png'/><p>Custom Data visualisation app that uses Xero API made for Pilkadaris Advisory.   </p></div> </Link>
         <Link to = "work/Tic-Tac-Toe">  <div> <h3>Tic Tac Toe</h3> <img src = '/ttt.png'/><p>Simple javascript multiplayer online game.</p></div> </Link>
         <Link to = "work/First-Glance"> <div> <h3> First Glance</h3> <img src = '/placeholder-square.png'/> <p>As the name suggest, it gives you information about stocks, weather and exchange rates. </p></div> </Link>
