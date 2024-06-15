@@ -107,9 +107,9 @@ footer{
   background-color: white;
     bottom: 0px;
     left: 0;
-    position:absolute;
+    position: fixed;
     width: 100%;
-    justify-content: space-between;
+    /* justify-content: space-between; */
 }
     
 .animal{
@@ -186,6 +186,9 @@ color: rgb(73, 73, 73);
   width: 75vw;
   flex-wrap: wrap;
   padding-right: 2em;
+    border-bottom-style: solid; 
+  border-bottom-width: 0px; 
+  margin-bottom: 30px;
 }
 
 .carousel div {

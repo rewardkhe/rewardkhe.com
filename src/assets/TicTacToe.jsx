@@ -74,7 +74,7 @@ export function TicTacToe() {
     <>
     
        <div id="gameContainer">
-        <h2>Welcome to my game </h2>
+        {/* <h2>Welcome to my game </h2> */}
       <h2>Tic Tac Toe</h2>
       <div id="cellContainer">
         {cells.map((cell, index) => (
@@ -84,7 +84,7 @@ export function TicTacToe() {
         ))}
       </div>
       <div id="statusText">{statusText}</div>
-      <button onClick={restartGame}>Restart Game</button>
+      <button onClick={restartGame}>Reset</button>
     </div>
   </>
 );

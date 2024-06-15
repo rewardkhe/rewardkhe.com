@@ -25,6 +25,8 @@ return(
      <Link to = "/work"> Work </Link> 
     <Link to = "/about"> About </Link> 
  </div>
+       <hr />
+
 
  <Routes>
       <Route path="/" element = {<Home/>} /> 
@@ -45,8 +47,12 @@ return(
 
       <Route/>
     </Routes>
+        
+       
 
  <Footer />
+
+
     </>
    )
 }

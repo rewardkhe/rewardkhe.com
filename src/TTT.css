@@ -17,9 +17,9 @@ h2{
     cursor: pointer;
 }
 #gameContainer{
-    font-family: cursive;
+    /* font-family: cursive; */
     text-align: center;
-    padding: 20%;
+    padding: 5%;
 }
 #cellContainer{
     display: grid;
@@ -39,7 +39,16 @@ h2{
 
 button{
     font-size: large;
-    font-family: cursive;
+    padding: 5px 20px;
     color: rgb(255, 255, 255);
-    background-color: seagreen;
+    background-color: #327e53;
+    border: solid;
+      transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+button:hover{
+        background-color: #ff2121;
+        
+
 }
