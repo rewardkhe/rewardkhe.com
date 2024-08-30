@@ -72,20 +72,20 @@ export function TicTacToe() {
   // Render the game
   return (
     <>
-    
-       <div id="gameContainer">
+
+      <div id="gameContainer">
         {/* <h2>Welcome to my game </h2> */}
-      <h2>Tic Tac Toe</h2>
-      <div id="cellContainer">
-        {cells.map((cell, index) => (
-          <div key={index} className="cell" onClick={() => cellClicked(index)}>
-            {cell}
-          </div>
-        ))}
+        <h2>Tic Tac Toe</h2>
+        <div id="cellContainer">
+          {cells.map((cell, index) => (
+            <div key={index} className="cell" onClick={() => cellClicked(index)}>
+              {cell}
+            </div>
+          ))}
+        </div>
+        <div id="statusText">{statusText}</div>
+        <button onClick={restartGame}>Reset</button>
       </div>
-      <div id="statusText">{statusText}</div>
-      <button onClick={restartGame}>Reset</button>
-    </div>
-  </>
-);
+    </>
+  );
 }
