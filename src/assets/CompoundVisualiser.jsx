@@ -95,14 +95,35 @@ export function CompoundVisualiser() {
           />
           <CartesianGrid strokeDasharray="3 3" />
 
-          <Tooltip
+          {/* <Tooltip
             formatter={(value, name) => [`$${value.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}`, `Saving ${name.slice(-1)}`]}
-          />
+          /> */}
+
+          <Tooltip 
+              content={({ payload }) => {
+                if (!payload || !payload.length) return null;
+
+                // Sort the data in descending order based on the value
+                const sortedPayload = [...payload].sort((a, b) => b.value - a.value);
+
+                return (
+                  <div className="custom-tooltip">
+                    <p>{`Year: ${sortedPayload[0]?.payload.year}`}</p>
+                    {sortedPayload.map((entry, index) => (
+                      <p key={index} style={{ color: entry.color }}>
+                        {`Saving ${entry.name.slice(-1)}: $${entry.value.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}`}
+                      </p>
+                    ))}
+                  </div>
+                );
+              }}
+            />
+
 
           <Legend />
           {Array.from({ length: 5 }).map((_, index) => (
             <Line
-              type="monotone"
+              type="basis"
               dataKey={`saving${index + 1}`}
               stroke="#0000FF"
               key={index}

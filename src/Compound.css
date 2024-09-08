@@ -30,3 +30,20 @@ input[type=text] {
   margin: 2px 3px;
   box-sizing: border-box;
 }
+
+.custom-tooltip {
+  background-color: white; /* White background for the tooltip */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.custom-tooltip p {
+  margin: 0;
+  padding: 5px;
+  transition: background-color 0.01s ease; /* Smooth hover transition */
+}
+
+.custom-tooltip p:hover {
+  background-color: #f0f0f0; /* Slightly darker background when hovering */
+}
