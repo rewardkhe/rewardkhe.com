@@ -3,9 +3,7 @@ h2{
     text-align: center;
     margin: 20px;
     font-size: 2em;
-
 }
-
 
 .cell{
     width: 75px;
@@ -34,7 +32,6 @@ h2{
     font-weight: bolder;
     font-family: cursive;
     margin: 20px;
-
 }
 
 button{
@@ -49,6 +46,4 @@ button{
 
 button:hover{
         background-color: #ff2121;
-        
-
 }

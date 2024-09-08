@@ -5,18 +5,21 @@ export function Home() {
         <>
             <div className="intro">
                 <div className="intro-1">
-                    <b> Graduated from the University of Newcastle with a Bachelor of Information Technology, majoring in System Development, and recently completed Master of Information Technology with a specialisation in Cybersecurity at King’s Own Institute.</b>
-                    <br/> <b> I have expertise in building performant web applications with a focus on design and security.  I am currently seeking entry-level opportunities in web or software development roles.</b>
-                   
-                   <h3> Education </h3> <br/>
-                        <h4>The University of Newcastle </h4><br/>
-                        <p> Bachelor of Information Technology, System Development Major [Jul 2018 - Jul 2022]</p> <br/>
+                    <h3> Professional Summary </h3>
+                    <p style={{ textIndent: '20px' }}> Graduated from the University of Newcastle with a Bachelor of Information Technology, majoring in System Development, and recently completed Master of Information Technology with a specialisation in Cybersecurity at King’s Own Institute.
+                        <br />I have expertise in building performant web applications with a focus on design and security.  I am currently seeking entry-level opportunities in web or software development roles.</p>
 
-                        <h4>King’s Own Institute</h4><br/> 
-                        <p> Master of Information Technology, Cybersecurity Major  [Nov 2022 - Jun 2024]</p> <br/>
-                    
-                   
-                    <h3> <br />Relevant Coursework</h3>
+                    <h3><br /> Education </h3>
+                    <b>The University of Newcastle </b>
+                    <p>Bachelor of Information Technology, System Development Major &nbsp; [Jul 2018 - Jul 2022] <br />
+                        Gained experience with cloud technology and cybersecurity tools such as Wireshark, Burp Suite, Nessus and Nmap</p>
+
+                    <b>King’s Own Institute</b>
+                    <p> Master of Information Technology, Cybersecurity Major [Nov 2022 - Jun 2024] <br />
+                        Completed many computer science core courses as electives. Notable subjects are mentioned in the below section.
+                    </p>
+
+                    <h3><br />Relevant Coursework</h3>
                     <ul>
                         <li>Data Structures</li>
                         <li>Algorithms</li>
@@ -31,7 +34,7 @@ export function Home() {
                         <li>Applied Cybersecurity</li>
                         <li>Digital Forensics</li>
                     </ul>
-                </div>
+                </div >
                 <div className="intro-2">
                     <h3> Personal Projects</h3>
                     <div className="carousel">
@@ -46,7 +49,7 @@ export function Home() {
 
                     </div>
                 </div>
-            </div>
+            </div >
 
         </>
     )
