@@ -12,11 +12,11 @@ export function Home() {
                     <h3><br /> Education </h3>
                     <b>The University of Newcastle </b>
                     <p>Bachelor of Information Technology, System Development Major &nbsp; (Jul 2018 - Jul 2022) <br />
-                        Completed many computer science core courses as electives. Notable subjects are mentioned in the section below. </p>
+                        Took many computer science core courses in my electives. Notable subjects are listed in the section below. </p>
 
                     <b>King’s Own Institute</b>
                     <p> Master of Information Technology, Cybersecurity Major &nbsp;(Nov 2022 - Jun 2024)<br />
-                        Gained experience with cloud technology and cybersecurity tools such as Wireshark, Burp Suite, Nessus and Nmap</p>
+                        Gained experience with cloud technologies and cybersecurity tools such as Wireshark, Burp Suite, Nessus and Nmap</p>
 
 
                     <h3><br />Relevant Coursework</h3>
@@ -46,8 +46,21 @@ export function Home() {
                         {/* <Link to="work/First-Glance"> <div> <h3> First Glance</h3> <img src='/placeholder-square.png' /> <p>Gives you information about stocks, weather & exchange rates</p></div> </Link> */}
                         {/* <Link to="work/Sudoku-Solver">  <div> <h3>Sudoku Buddy</h3> <img src='/placeholder-square.png' /><p>Sudoku buddy can either provide a hint or solve the puzzle for you  </p></div> </Link> */}
                         <Link to="work/Web-Socket-App">  <div> <h3>Websocket app</h3> <img src='/chat-websocket.png' /><p>Real time interactive chat app</p></div> </Link>
-
                     </div>
+
+                    <div className="intro-3">
+                        <h3> Technologies and other bits & bobs</h3>
+                        <p> <b>Languages:</b> Python, C++, Java, JavaScript, HTML, CSS, PHP, Regex, Scripting <br /></p>
+                        <p> <b>Libraries and platform: </b> React, NodeJS, MySQL, MongoDB, AWS, Cloudflare, Git, Docker<br /></p>
+                    </div>
+
+                    <div className="intro-4">
+                        <h3> <br /> What I'm up to:</h3>
+                        <p> <b>Learning list for Q4:</b> i) Advanced NodeJS concepts: multithreading, networking and security. ii) Oderbook implementation in TypeScript<br /></p>
+                        <p> <b>Currently Reading:</b> i) DDIA by Martin Kleppmann ii) Clean Code by Robert Cecil Martin aka Uncle Bob <br /></p>
+                        <p id="lastupdated"> Last updated on: 09/09/2024 </p>
+                    </div>
+
                 </div>
             </div >
 
