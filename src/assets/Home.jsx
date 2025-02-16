@@ -7,18 +7,21 @@ export function Home() {
                 <div className="intro-1">
                     <h3> Professional Summary </h3>
                     <p style={{ textIndent: '20px' }}> Graduated from the University of Newcastle with a Bachelor of Information Technology, majoring in System Development, and recently completed Master of Information Technology with a specialisation in Cybersecurity at King’s Own Institute.
-                        <br />I have expertise in building performant web applications with a focus on design and security.  I am currently seeking entry-level opportunities in web or software development roles.</p>
+                        I have expertise in building performant web applications with a focus on design and security.</p>
 
                     <h3><br /> Education </h3>
-                    <b>The University of Newcastle </b>
-                    <p>Bachelor of Information Technology, System Development Major &nbsp; (Jul 2018 - Jul 2022) <br />
-                        Took many computer science core courses in my electives. Notable subjects are listed in the section below. </p>
-
-                    <b>King’s Own Institute</b>
-                    <p> Master of Information Technology, Cybersecurity Major &nbsp;(Nov 2022 - Jun 2024)<br />
-                        Gained experience with cloud technologies and cybersecurity tools such as Wireshark, Burp Suite, Nessus and Nmap</p>
-
-
+                    <b>The University of Newcastle </b><br />
+                    Bachelor of Information Technology, System Development Major (Jul 2018 - Jul 2022) <br />
+                        - Focused on a whole curriculum that included core computer science courses, such as algorithms, data structures, and software engineering principles.<br />
+                        - Developed strong foundations in system architecture, programming, and database management.
+                        <br />
+                    
+                    <b><br /> King’s Own Institute </b><br />
+                    Master of Information Technology, Cybersecurity Major (Nov 2022 - Jun 2024)<br />
+                        - Gained expertise in cloud technologies and cybersecurity tools, including Wireshark, Burp Suite, Nessus, and Nmap. <br />
+                        - Worked on hands-on projects to identify web security vulnerabilities and address risks associated with JavaScript, Cross-Site Scripting (XSS), and other common security pitfalls.<br />
+                        - Completed practical exercises in web application security through platforms like DVWA (Damn Vulnerable Web Application).
+                    
                     <h3><br />Relevant Coursework</h3>
                     <ul>
                         <li>Data Structures</li>
@@ -26,7 +29,7 @@ export function Home() {
                         <li>Software Verification & Validation</li>
                         <li>Web Programming</li>
                         <li>Systems & Network Adminstration</li>
-                        <li>Mobile Applicaiton Programming</li>
+                        <li>Mobile App Programming</li>
                         <li>Project Management</li>
                         <li>Predictive Analytics</li>
                         <li>Statistics and Data Analysis</li>
@@ -34,6 +37,13 @@ export function Home() {
                         <li>Applied Cybersecurity</li>
                         <li>Digital Forensics</li>
                     </ul>
+
+
+                    <h3> <br />Technologies</h3>
+                    <p> <b>Languages:</b> HTML, SCSS, TypeSecript, Python, Java, SQL, PHP, Regex, Scripting <br /></p>
+                    <p> <b>Libraries and ecosystem: </b> React, NodeJS, MySQL, Selenium, AWS, Cloudflare, Git, Docker<br /></p>
+
+                    
                 </div >
                 <div className="intro-2">
                     <h3> Personal Projects</h3>
@@ -46,20 +56,16 @@ export function Home() {
                         {/* <Link to="work/First-Glance"> <div> <h3> First Glance</h3> <img src='/placeholder-square.png' /> <p>Gives you information about stocks, weather & exchange rates</p></div> </Link> */}
                         {/* <Link to="work/Sudoku-Solver">  <div> <h3>Sudoku Buddy</h3> <img src='/placeholder-square.png' /><p>Sudoku buddy can either provide a hint or solve the puzzle for you  </p></div> </Link> */}
                         <Link to="work/Web-Socket-App">  <div> <h3>Websocket app</h3> <img src='/chat-websocket.png' /><p>Real time interactive chat app</p></div> </Link>
+                        <Link to="work/Countdown">  <div> <h3>Countdddown app</h3> <img src='/countdown.png' /><p>Countdown app to prevent you sidetracking</p></div> </Link>
+
                     </div>
 
-                    <div className="intro-3">
-                        <h3> Technologies and other bits & bobs</h3>
-                        <p> <b>Languages:</b> Python, C++, Java, JavaScript, HTML, CSS, PHP, Regex, Scripting <br /></p>
-                        <p> <b>Libraries and platform: </b> React, NodeJS, MySQL, MongoDB, AWS, Cloudflare, Git, Docker<br /></p>
-                    </div>
-
-                    <div className="intro-4">
+                    {/* <div className="intro-4">
                         <h3> <br /> What I'm up to:</h3>
                         <p> <b>Learning list for Q4:</b> i) Advanced NodeJS concepts: multithreading, networking and security. ii) Oderbook implementation in TypeScript<br /></p>
                         <p> <b>Currently Reading:</b> i) DDIA by Martin Kleppmann ii) Clean Code by Robert Cecil Martin aka Uncle Bob <br /></p>
                         <p id="lastupdated"> Last updated on: 09/09/2024 </p>
-                    </div>
+                    </div> */}
 
                 </div>
             </div >

@@ -10,6 +10,7 @@ import { SudokuSolver } from './assets/SudokuSolver'
 import { TicTacToe } from './assets/TicTacToe'
 import { WebSocketApp } from './assets/WebSocketApp'
 import { XeroMate } from './assets/XeroMate'
+import { Countdown } from './assets/Countdown'
 
 import { Footer } from './assets/Footer'
 import { Home } from './assets/Home'
@@ -27,7 +28,6 @@ function App() {
          </div>
          <hr />
 
-
          <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/work" element={<Work />} />
@@ -40,16 +40,12 @@ function App() {
             <Route path="/work/Tic-Tac-Toe" element={<TicTacToe />} />
             <Route path="/work/web-socket-app" element={<WebSocketApp />} />
             <Route path="/work/Xero-Mate" element={<XeroMate />} />
-
-
+            <Route path="/work/Countdown" element={<Countdown />} />
 
             <Route path="*" element={<NotFound />} />
 
             <Route />
          </Routes>
-
-
-
          <Footer />
 
 
