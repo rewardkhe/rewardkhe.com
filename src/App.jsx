@@ -23,8 +23,6 @@ function App() {
       <>
          <div id="linkclass">
             <Link to="/"> Home </Link>
-            {/* <Link to = "/work"> Work </Link>  */}
-            {/* <Link to="/about"> About </Link> */}
          </div>
          <hr />
 
@@ -41,10 +39,7 @@ function App() {
             <Route path="/work/web-socket-app" element={<WebSocketApp />} />
             <Route path="/work/Xero-Mate" element={<XeroMate />} />
             <Route path="/work/Countdown" element={<Countdown />} />
-
             <Route path="*" element={<NotFound />} />
-
-            <Route />
          </Routes>
          <Footer />
 
