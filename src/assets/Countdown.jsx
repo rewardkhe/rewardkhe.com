@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import '../Countdown.css';
+// import '../Countdown.css';
 
 export function Countdown() {
     const [timeLeft, setTimeLeft] = useState(0); // Time left in seconds
