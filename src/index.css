@@ -185,7 +185,7 @@ footer{
     list-style-type: none;
 }
 
- @media screen and (max-width: 1100px) {
+  @media screen and (max-width: 1100px) {
     .intro-1 ul{
       columns: 2;
       margin: 0em 2em;
@@ -204,5 +204,41 @@ footer{
       width: auto;
     }
 
+  }
+
+  button {
+    font-size: large;
+    padding: 10px 24px;
+    color: #888383;
+    background-color: #e8eaec; /* Soft green */
+    border: none;
+    border-radius: 5px;
+    transition-duration: 0.3s;
+    cursor: pointer;
+    margin: 8px; /* <-- This adds spacing around the button */
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+
 }
+
+button:hover {
+    background-color: #d8fcff; /* Deeper green */
+}
+
+input {
+  padding: 12px 16px;
+  font-size: large;
+  color: #555; /* Slightly darker text for readability */
+  background-color: #f5f5f5; /* Soft background */
+  border: 1px solid #ccc; /* Light border */
+  border-radius: 5px; /* Rounded edges matching the buttons */
+  transition: border-color 0.3s, box-shadow 0.3s;
+  outline: none; /* Removes the blue outline on focus (replace with custom) */
+  width: 250px; /* Or 100%, depending on container */
+  box-sizing: border-box; /* Keeps padding inside the width */
+}
+
+
+
 

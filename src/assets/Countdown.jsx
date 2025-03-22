@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-// import '../Countdown.css';
+import '../Countdown.css';
 
 export function Countdown() {
     const [timeLeft, setTimeLeft] = useState(0); // Time left in seconds
@@ -118,6 +118,7 @@ return (
           placeholder="Enter hours"
           value={inputHours}
           onChange={(e) => setInputHours(e.target.value)}
+          className="countdown-hours-input"
         />
         <button onClick={startCountdownFromHours}>Start Countdown</button>
       </div>
@@ -130,6 +131,7 @@ return (
         />
         <button onClick={startCountdownFromDate}>Set Target Date</button>
       </div>
+      
 
        {/* Toggle Fullscreen button */}
       <button onClick={toggleFullScreen}>

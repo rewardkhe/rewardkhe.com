@@ -1,7 +1,7 @@
 /* Apply black background to the Countdown page only */
 .countdown-container {
-  background-color: #000000;
-  color: #00FF00; /* Green text color */
+  background-color: #ffffff;
+  /* color: #00FF00;  */
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
@@ -15,7 +15,7 @@
 .countdown-container {
   text-align: center;
   padding: 20px;
-  border: 2px solid #00FF00;
+  /* border: 2px solid #00FF00; */
   border-radius: 10px;
 }
 
@@ -33,9 +33,10 @@
 
 /* Input fields style */
 .countdown-container input {
-  background-color: #333333; /* Dark background for inputs */
-  color: #00FF00; /* Green text */
-  border: 1px solid #00FF00;
+  font-size: large;
+  padding: 10px 24px;
+  color: #888383;
+  background-color: #e8eaec; /* Soft green */
   padding: 10px;
   margin: 10px 0;
   border-radius: 5px;
@@ -44,11 +45,12 @@
 
 /* Buttons style */
 .countdown-container button {
-  background-color: #00FF00;
-  color: #000000;
+  font-size: large;
+  padding: 10px 24px;
+  color: #888383;
+  background-color: #e8eaec; /* Soft green */
   border: none;
-  padding: 10px 20px;
-  font-size: 18px;
+  
   cursor: pointer;
   border-radius: 5px;
   margin: 5px;
@@ -56,11 +58,10 @@
 
 /* Button hover effect */
 .countdown-container button:hover {
-  background-color: #33cc33; /* Darker green on hover */
-}
+  background-color: #d8fcff;}
 
 .countdown-container hr {
-  border-color: #00FF00;
+  /* border-color: #00FF00; */
   width: 60%;
   margin: 20px auto;
 }
@@ -72,9 +73,18 @@
   width: 100%;
   height: 100%;
   background-color: #000000;
-  color: #00FF00;
+  /* color: #00FF00; */
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
   z-index: 9999; /* Ensures the full screen is above everything */}
+
+  /* In Countdown.css or a relevant CSS file */
+.countdown-container input[type="datetime-local"], input[type="number"] {
+  width: 300px; 
+}
+
+/* .countdown-container .countdown-hours-input {
+  width: 300px; 
+} */

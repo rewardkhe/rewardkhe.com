@@ -47,3 +47,21 @@ input[type=text] {
 .custom-tooltip p:hover {
   background-color: #f0f0f0; /* Slightly darker background when hovering */
 }
+
+
+.input-row {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centers the items horizontally */
+  margin-bottom: 10px; /* Adjust spacing as needed */
+}
+
+input:focus {
+  border-color: #b2bbbd; /* Match your button bg color */
+  box-shadow: 0 0 5px rgba(178, 187, 189, 0.8); /* Soft glow on focus */
+}
+
+input::placeholder {
+  color: #aaa; /* Subtle placeholder color */
+  font-style: italic;
+}

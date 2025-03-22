@@ -30,45 +30,45 @@ export function CompoundVisualiser() {
     <div>
       <h3>Compound Interest Visualiser💸</h3>
 
-      <label>
+      <label className="input-row">
         Number of Years:
         <input type="number" value={years} onChange={(e) => setYears(parseInt(e.target.value))} />
       </label>
 
       <br />
 
-      {Array.from({ length: 5 }).map((_, index) => (
-        <div key={index}>
+        {Array.from({ length: 5 }).map((_, index) => (
+          <div key={index} className="input-row">
 
-          <label>
-            Annual Saving {index + 1}:
-            <input
-              type="text"
-              value={`$${savings[index].toLocaleString()}`}
-              onChange={(e) =>
-                setSavings((prevSavings) =>
-                  prevSavings.map((s, i) => (i === index ? parseFloat(e.target.value.replace(/\D/g, '')) || '' : s))
-                )
-              }
-            />
-          </label>
-          <label>
-            Annual Return {index + 1}:
-            <input
-              type="text"
-              value={`${returns[index]}%`}
-              onChange={(e) =>
-                setReturns((prevReturns) =>
-                  prevReturns.map((r, i) =>
-                    i === index ? parseFloat(e.target.value.replace(/[^\d.]/g, '')) || '' : r
+            <label>
+              Annual Saving {index + 1}:
+              <input
+                type="text"
+                value={`$${savings[index].toLocaleString()}`}
+                onChange={(e) =>
+                  setSavings((prevSavings) =>
+                    prevSavings.map((s, i) => (i === index ? parseFloat(e.target.value.replace(/\D/g, '')) || '' : s))
                   )
-                )
-              }
-            />
-          </label>
+                }
+              />
+            </label>
+            <label>
+              Annual Return {index + 1}:
+              <input
+                type="text"
+                value={`${returns[index]}%`}
+                onChange={(e) =>
+                  setReturns((prevReturns) =>
+                    prevReturns.map((r, i) =>
+                      i === index ? parseFloat(e.target.value.replace(/[^\d.]/g, '')) || '' : r
+                    )
+                  )
+                }
+              />
+            </label>
 
-        </div>
-      ))}
+          </div>
+        ))} 
       <br />
       <button onClick={handleCalculate}>Calculate</button>
       <br />
