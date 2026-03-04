@@ -284,24 +284,26 @@ window.onload = function () {
 
 
 document.write('<div id="header">\
-  <a class="button left-button" onclick="window.location.href=\'/\'">Home</a>\
-  <a class="button" href="javascript:toggleTheme()" id="theme-toggle-calendar">Dark mode</a>\
-  <a class="button" href="javascript:smoothScrollToToday()">Scroll to today</a>\
-  <a class="button" href="javascript:showHelp()">Help</a>\
+  <div id="header-left">\
+    <a class="home-link" href="/">Home</a>\
+  </div>\
+  <div id="header-right">\
+    <a class="button" href="javascript:smoothScrollToToday()">Scroll to today</a>\
+    <label class="theme-switch" aria-label="Toggle dark mode">\
+      <input id="theme-toggle-input-calendar" type="checkbox" onchange="toggleTheme()">\
+      <span class="theme-slider"></span>\
+    </label>\
+  </div>\
 </div>');
 
 document.write('<table id="calendar"></table>');
-document.write('<div id="help"><div><ul><li>Click on a day to add a note</li><li>To delete a note, delete its text</li><li>Use the scroll wheel to move forward or backward in time</li></ul><a class="button" href="javascript:hideHelp()">Close</a></div></div>');
-
-function showHelp() { document.getElementById('help').style.display = 'block'; }
-function hideHelp() { document.getElementById('help').style.display = 'none'; }
 
 function applyTheme(theme) {
   var isDark = theme === 'dark';
   document.body.classList.toggle('dark-theme', isDark);
-  var toggleButton = document.getElementById('theme-toggle-calendar');
-  if (toggleButton) {
-    toggleButton.innerText = isDark ? 'Light mode' : 'Dark mode';
+  var toggleInput = document.getElementById('theme-toggle-input-calendar');
+  if (toggleInput) {
+    toggleInput.checked = isDark;
   }
 }
 

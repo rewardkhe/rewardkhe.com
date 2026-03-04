@@ -8,6 +8,13 @@
     --today-border: black;
     --textarea-bg: #cfe7ff;
     --textarea-border: #5fafff;
+    --weekday-text: #6b7280;
+    --week-number-bg: #f0f0f0;
+    --button-bg-top: #ffffff;
+    --button-bg-bottom: #dfdfdf;
+    --button-bg-active-top: #cfcfcf;
+    --button-bg-active-bottom: #dfdfdf;
+    --button-border: #999;
 }
 
 body.dark-theme {
@@ -20,6 +27,13 @@ body.dark-theme {
     --today-border: #8fb3ff;
     --textarea-bg: #1d2735;
     --textarea-border: #4a678f;
+    --weekday-text: #c5ceda;
+    --week-number-bg: #1a2432;
+    --button-bg-top: #202b3a;
+    --button-bg-bottom: #151d29;
+    --button-bg-active-top: #141b26;
+    --button-bg-active-bottom: #202b3a;
+    --button-border: #3e4d62;
 }
 
 html, body {
@@ -27,25 +41,91 @@ html, body {
 }
   
 #calendar {
-min-height: 100vh;}
+    min-height: 100vh;
+    margin-top: 54px;
+}
 
 #header {
-    line-height: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     background: var(--header-bg);
     color: var(--text);
     position: fixed;
     left: 0;
     right: 0;
-    height: 27px;
-    padding: 5px;
-    text-align: center;
+    height: 38px;
+    padding: 5px 12px;
     top: 0;
     border-bottom: 2px solid var(--border);
+    z-index: 1000;
 }
 
-.left-button {
-    margin-right: auto; /* pushes it to the far left in flex layout */
-  }
+#header-left,
+#header-right {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.home-link {
+    font-weight: bold;
+    color: var(--text);
+    text-decoration: none;
+    line-height: 1;
+}
+
+.home-link:hover {
+    color: var(--text);
+}
+
+.theme-switch {
+    position: relative;
+    width: 38px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+#theme-toggle-input-calendar {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+}
+
+.theme-slider {
+    width: 38px;
+    height: 22px;
+    background: #c5ccd3;
+    border-radius: 999px;
+    transition: background-color 0.25s ease;
+    display: inline-block;
+    position: relative;
+}
+
+.theme-slider::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 2px;
+    top: 2px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease;
+}
+
+#theme-toggle-input-calendar:checked + .theme-slider {
+    background: #34c759;
+}
+
+#theme-toggle-input-calendar:checked + .theme-slider::before {
+    transform: translateX(16px);
+}
 
 
 #help {
@@ -88,29 +168,31 @@ a.button {
     padding: 5px 15px;
     line-height: 15px;
     margin: 0 0 0 5px;
-    border: 1px solid #999;
+    border: 1px solid var(--button-border);
     -moz-border-radius: 4px;
     -webkit-border-radius: 4px;
     border-radius: 4px;
-    background: #efefef;
+    background: var(--button-bg-bottom);
     background: -webkit-gradient(
         linear,
         left top,
         left bottom,
-        from(#ffffff),
-        to(#dfdfdf)
+        from(var(--button-bg-top)),
+        to(var(--button-bg-bottom))
     );
+    background: linear-gradient(to bottom, var(--button-bg-top), var(--button-bg-bottom));
 }
 
 a.button:active {
-    background: #d7d7d7;
+    background: var(--button-bg-active-bottom);
     background: -webkit-gradient(
         linear,
         left top,
         left bottom,
-        from(#cfcfcf),
-        to(#dfdfdf)
+        from(var(--button-bg-active-top)),
+        to(var(--button-bg-active-bottom))
     );
+    background: linear-gradient(to bottom, var(--button-bg-active-top), var(--button-bg-active-bottom));
 }
 
 body,
@@ -202,7 +284,7 @@ td.shaded textarea {
   
 .weekday-name {
     font-size: 10px; 
-    color: gray;    
+    color: var(--weekday-text);    
 }
   
 .week-number {
@@ -210,7 +292,8 @@ td.shaded textarea {
     text-align: center;
     padding: 3px 10px;
     vertical-align: middle;
-    background-color: var(--surface, #f0f0f0);
+    background-color: var(--week-number-bg);
+    color: var(--text);
 }
   
 
