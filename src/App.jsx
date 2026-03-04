@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Link, Routes, Route } from 'react-router-dom'
 import './App.css'
 import { About } from './assets/About'
@@ -19,13 +20,38 @@ import { NotFound } from './assets/Notfound'
 
 import { Work } from './assets/Work'
 
+const THEME_KEY = 'rk-theme'
+
 function App() {
+   const [theme, setTheme] = useState(() => {
+      const savedTheme = localStorage.getItem(THEME_KEY)
+      if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+   })
+
+   useEffect(() => {
+      document.documentElement.setAttribute('data-theme', theme)
+      document.documentElement.style.colorScheme = theme
+      localStorage.setItem(THEME_KEY, theme)
+   }, [theme])
+
    return (
       <>
-         <div id="linkclass">
-            <Link to="/"> Home </Link>
+         <div className="app-header">
+            <div id="linkclass">
+               <Link to="/"> Home </Link>
+               <label className="theme-switch" aria-label="Toggle dark mode">
+                  <input
+                     id="theme-toggle-input"
+                     type="checkbox"
+                     checked={theme === 'dark'}
+                     onChange={() => setTheme((prevTheme) => (prevTheme === 'dark' ? 'light' : 'dark'))}
+                  />
+                  <span className="theme-slider" />
+               </label>
+            </div>
+            <hr />
          </div>
-         <hr />
 
          <Routes>
             <Route path="/" element={<Home />} />

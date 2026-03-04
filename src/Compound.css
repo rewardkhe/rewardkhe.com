@@ -32,9 +32,10 @@ input[type=text] {
 }
 
 .custom-tooltip {
-  background-color: white; /* White background for the tooltip */
+  background-color: var(--card);
+  color: var(--text);
   padding: 10px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--border);
   border-radius: 5px;
 }
 
@@ -45,7 +46,7 @@ input[type=text] {
 }
 
 .custom-tooltip p:hover {
-  background-color: #f0f0f0; /* Slightly darker background when hovering */
+  background-color: var(--surface);
 }
 
 
@@ -57,7 +58,7 @@ input[type=text] {
 }
 
 input:focus {
-  border-color: #b2bbbd; /* Match your button bg color */
+  border-color: var(--accent);
   box-shadow: 0 0 5px rgba(178, 187, 189, 0.8); /* Soft glow on focus */
 }
 

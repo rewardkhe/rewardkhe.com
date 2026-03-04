@@ -1,13 +1,38 @@
+:root {
+    --bg: white;
+    --text: black;
+    --border: black;
+    --header-bg: white;
+    --day-bg: white;
+    --day-shaded: #cfe7ff;
+    --today-border: black;
+    --textarea-bg: #cfe7ff;
+    --textarea-border: #5fafff;
+}
+
+body.dark-theme {
+    --bg: #0f1216;
+    --text: #e7ebef;
+    --border: #465262;
+    --header-bg: #11161d;
+    --day-bg: #131922;
+    --day-shaded: #1d2735;
+    --today-border: #8fb3ff;
+    --textarea-bg: #1d2735;
+    --textarea-border: #4a678f;
+}
+
 html, body {
     height: 100%;
-  }
+}
   
 #calendar {
 min-height: 100vh;}
 
 #header {
     line-height: 27px;
-    background: white;
+    background: var(--header-bg);
+    color: var(--text);
     position: fixed;
     left: 0;
     right: 0;
@@ -15,7 +40,7 @@ min-height: 100vh;}
     padding: 5px;
     text-align: center;
     top: 0;
-    border-bottom: 2px solid black;
+    border-bottom: 2px solid var(--border);
 }
 
 .left-button {
@@ -58,7 +83,7 @@ min-height: 100vh;}
 
 a.button {
     display: inline-block;
-    color: black;
+    color: var(--text);
     text-decoration: none;
     padding: 5px 15px;
     line-height: 15px;
@@ -90,8 +115,8 @@ a.button:active {
 
 body,
 td {
-    background: white;
-    color: black;
+    background: var(--bg);
+    color: var(--text);
     margin: 0;
     font: 14px sans-serif;
 }
@@ -99,19 +124,20 @@ td {
 table {
     margin: 0 auto;
     border-spacing: 0 0;
-    border-left: 1px solid black;
-    border-top: 1px solid black;
+    border-left: 1px solid var(--border);
+    border-top: 1px solid var(--border);
 }
 
 td {
-    border-right: 1px solid black;
-    border-bottom: 1px solid black;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
     padding: 3px 15px 20px 3px;
     text-align: right;
     vertical-align: top;
     width: 120px;
     height: 100px;
     cursor: pointer;
+    background: var(--day-bg);
 }
 
 td span {
@@ -132,14 +158,14 @@ td.extra {
 }
 
 td.shaded {
-    background: #cfe7ff;
+    background: var(--day-shaded);
 }
 
 td.today {
-    border-left: 2px solid black;
-    border-top: 2px solid black;
-    border-right: 3px solid black;
-    border-bottom: 3px solid black;
+    border-left: 2px solid var(--today-border);
+    border-top: 2px solid var(--today-border);
+    border-right: 3px solid var(--today-border);
+    border-bottom: 3px solid var(--today-border);
     padding-top: 1px;
     width: 116px;
 }
@@ -151,8 +177,9 @@ textarea {
     font: 12px sans-serif;
     margin: 3px 0 0 0;
     padding: 2px 5px 0 5px;
-    background: #cfe7ff;
-    border: 1px solid #5fafff;
+    background: var(--textarea-bg);
+    color: var(--text);
+    border: 1px solid var(--textarea-border);
     -moz-border-radius: 4px;
     -webkit-border-radius: 4px;
     resize: none;
@@ -163,7 +190,7 @@ textarea:focus {
 }
 
 td.shaded textarea {
-    background: white;
+    background: var(--day-bg);
 }
 
 
@@ -183,7 +210,7 @@ td.shaded textarea {
     text-align: center;
     padding: 3px 10px;
     vertical-align: middle;
-    background-color: #f0f0f0;
+    background-color: var(--surface, #f0f0f0);
 }
   
 

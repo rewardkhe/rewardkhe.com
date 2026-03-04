@@ -46,6 +46,7 @@ var todayDate;
 var firstDate;
 var lastDate;
 var calendarTableElement;
+var THEME_KEY = 'rk-theme';
 var itemPaddingBottom = (navigator.userAgent.indexOf('Firefox') != -1) ? 2 : 0;
 var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 var weekdays = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
@@ -275,6 +276,7 @@ function loadCalendarAroundDate(seedDate) {
 window.onload = function () {
   calendarTableElement = document.getElementById('calendar');
   todayDate = new Date();
+  applyTheme(localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light');
   loadCalendarAroundDate(todayDate);
   setInterval(poll, 100);
 }
@@ -282,7 +284,8 @@ window.onload = function () {
 
 
 document.write('<div id="header">\
-  <a class="button left-button" onclick="window.location.href=\'https://www.rewardkhe.com/\'">Home</a>\
+  <a class="button left-button" onclick="window.location.href=\'/\'">Home</a>\
+  <a class="button" href="javascript:toggleTheme()" id="theme-toggle-calendar">Dark mode</a>\
   <a class="button" href="javascript:smoothScrollToToday()">Scroll to today</a>\
   <a class="button" href="javascript:showHelp()">Help</a>\
 </div>');
@@ -292,3 +295,18 @@ document.write('<div id="help"><div><ul><li>Click on a day to add a note</li><li
 
 function showHelp() { document.getElementById('help').style.display = 'block'; }
 function hideHelp() { document.getElementById('help').style.display = 'none'; }
+
+function applyTheme(theme) {
+  var isDark = theme === 'dark';
+  document.body.classList.toggle('dark-theme', isDark);
+  var toggleButton = document.getElementById('theme-toggle-calendar');
+  if (toggleButton) {
+    toggleButton.innerText = isDark ? 'Light mode' : 'Dark mode';
+  }
+}
+
+function toggleTheme() {
+  var newTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
+  localStorage.setItem(THEME_KEY, newTheme);
+  applyTheme(newTheme);
+}

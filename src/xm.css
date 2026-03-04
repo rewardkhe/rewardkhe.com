@@ -1,127 +1,120 @@
 .flexbox {
-    font-size: large;
-    /* font-weight: bold; */
-    display: flex;
-    height: 80%;
-    border: 0.2em solid rgb(0, 128, 122);
-    background: rgb(255, 255, 255);
-    font-family: Helvetica, sans-serif;
-    /* color: black; */
+  font-size: large;
+  display: flex;
+  height: 80%;
+  border: 0.2em solid rgb(0, 128, 122);
+  background: var(--card);
+  font-family: Helvetica, sans-serif;
 }
 
 .xeroMateContainer .sidebar-clmn {
-    padding: 0 1em;
-    text-align: left;
-    justify-items: end;
-    height: 85vh;
-    flex: 1;
-    background-color: #181D19;
-    color: rgb(255, 255, 255);
-    justify-content: flex-end;
-    align-items: flex-end;
+  padding: 0 1em;
+  text-align: left;
+  justify-items: end;
+  height: 85vh;
+  flex: 1;
+  background-color: #181d19;
+  color: #fff;
+  justify-content: flex-end;
+  align-items: flex-end;
 }
 
-.xeroMateContainer .sidebar-clmn {
-    a { color:rgb(235, 235, 235) ; } 
-}
-.xeroMateContainer .sidebar-clmn {
-    a:hover { color:rgb(98, 255, 127) ; font-weight: bold; } 
+.xeroMateContainer .sidebar-clmn a {
+  color: #ebebeb;
 }
 
-.xeroMateContainer .sidebar-clmn .s-clmn5 {
-    a {color:red ; font-weight: bold; } 
+.xeroMateContainer .sidebar-clmn a:hover {
+  color: rgb(98, 255, 127);
+  font-weight: bold;
+}
+
+.xeroMateContainer .sidebar-clmn .s-clmn5 a {
+  color: red;
+  font-weight: bold;
 }
 
 .xeroMateContainer .dashboard-clmn .title:hover {
-    color:#0084ff ; cursor: default;
+  color: #0084ff;
+  cursor: default;
 }
 
 .xeroMateContainer .dashboard-clmn {
-    flex: 4;
-    background-color: #F2F3F5 ;
-    padding: 0 1em;
+  flex: 4;
+  background-color: var(--surface);
+  padding: 0 1em;
 }
 
 .xeroMateContainer .dashboard-clmn .rows {
-    text-align: left;
-    font-weight: bold;
-}
-hr {
-    border: 0.1em solid #555555;
-    margin: 0.5em 0;
+  text-align: left;
+  font-weight: bold;
 }
 
 .xeroMateContainer .p-card {
-    flex: 1;
-    background-color: #ececf2;
-    text-align: left;
+  flex: 1;
+  background-color: var(--surface);
+  text-align: left;
 }
 
 .xeroMateContainer .p-card > div {
-    padding-left: 2em;
+  padding-left: 2em;
 }
 
-.card-row{
-    margin-left: 12px;
+.card-row {
+  margin-left: 12px;
 }
 
 .grid-cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-gap: 1em;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 1em;
 }
 
 .grid-cards > div {
-    background-color: #ffffff;
-    padding: 1em;
-    border-bottom: 0.2em solid transparent;
+  background-color: var(--card);
+  padding: 1em;
+  border-bottom: 0.2em solid transparent;
 }
 
 .grid-cards > div:hover {
-    background-color: #ebf3ff;
-    border-bottom: 0.2em solid #0084ff;
-    border-color: #0084ff;
-    padding: 1em;
+  background-color: #ebf3ff;
+  border-bottom: 0.2em solid #0084ff;
+  border-color: #0084ff;
+  padding: 1em;
 }
-
 
 .xeroMateContainer a {
   font-weight: bold;
-  color: #000000;
+  color: var(--text);
   text-decoration: none;
-  border: 0px solid transparent;
-    cursor: pointer;
-
+  border: 0 solid transparent;
+  cursor: pointer;
 }
+
 .xeroMateContainer a:hover {
-  color: rgb(0, 0, 0);
+  color: var(--text);
   border-bottom: 0.3em solid rgb(0, 132, 255);
-#ebf3ff    cursor: pointer;
+  cursor: pointer;
 }
 
 .main-cards {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    grid-gap: 1em;
-       margin-left: 12px;
-
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-gap: 1em;
+  margin-left: 12px;
 }
 
 .main-cards > div {
-    background-color: white;
-    padding: 5em 1em 5em 1em;
-    margin: 1em 0em 0em 0em;
-    border-bottom: 0.2em solid transparent;
-
+  background-color: var(--card);
+  padding: 5em 1em;
+  margin: 1em 0 0;
+  border-bottom: 0.2em solid transparent;
 }
 
 .main-cards > div:hover {
-    background-color: #ebf3ff;
-    border-bottom: 0.2em solid #0084ff;
+  background-color: #ebf3ff;
+  border-bottom: 0.2em solid #0084ff;
 }
 
-.mcard-1{
-    text-align: center;
+.mcard-1 {
+  text-align: center;
 }
-
-

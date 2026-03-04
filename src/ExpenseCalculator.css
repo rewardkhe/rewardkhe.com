@@ -1,0 +1,218 @@
+.expense-calc {
+  text-align: center;
+}
+
+.expense-layout {
+  display: grid;
+  grid-template-columns: max-content 360px;
+  gap: 90px;
+  justify-content: center;
+  padding: 50px 20px;
+  align-items: start;
+}
+
+.expense-left-pane {
+  min-width: 0;
+  padding-left: 10px;
+}
+
+.expense-right-pane {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 12px;
+  padding: 12px;
+  margin-right: 10px;
+  text-align: left;
+}
+
+.expense-right-pane h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.expense-mix-header {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  margin: 0 0 10px;
+  gap: 10px;
+}
+
+.expense-info-btn {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  margin: 0 !important;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.expense-info-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.expense-mix-info {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+
+.expense-mix-info p {
+  margin: 0 0 6px;
+}
+
+.expense-mix-info p:last-child {
+  margin-bottom: 0;
+}
+
+.expense-salary-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.expense-salary-row label {
+  margin: 0;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.expense-salary-input {
+  width: 170px !important;
+}
+
+.expense-pie-wrap {
+  width: 100%;
+  height: 360px;
+}
+
+.expense-pie-empty {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  text-align: center;
+  padding: 0 14px;
+}
+
+.expense-table-wrap {
+  width: max-content;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.expense-row-grid {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.expense-row-grid > :nth-child(1) {
+  flex: 0 0 26px;
+}
+
+
+.expense-row-grid > :nth-child(2),
+.expense-row-grid > :nth-child(3),
+.expense-row-grid > :nth-child(4),
+.expense-row-grid > :nth-child(5),
+.expense-row-grid > :nth-child(6) {
+  flex: 0 0 200px;
+  min-width: 100px;
+  max-width: 150px;
+}
+
+.expense-header-row {
+  margin-bottom: 6px;
+}
+
+.expense-header-cell {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  font-size: large;
+  font-weight: 700;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.expense-calc .expense-cell-control {
+  padding: 0 10px;
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  margin: 0 !important;
+  box-sizing: border-box;
+}
+
+.expense-calc .expense-remove-btn {
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  border-radius: 50%;
+  border: none;
+  background: #d11a1a;
+  margin: 0 !important;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+}
+
+.expense-calc .expense-remove-btn span {
+  width: 12px;
+  height: 3px;
+  border-radius: 4px;
+  background: #ffffff;
+  display: inline-block;
+}
+
+.expense-calc .expense-remove-btn:hover {
+  background: #b80f0f;
+}
+
+.expense-calc .expense-add-btn {
+  display: block;
+  margin: 20px auto 0 auto !important;
+}
+
+.expense-total-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.expense-total-control {
+  width: 220px !important;
+}
+
+@media (max-width: 1280px) {
+  .expense-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .expense-pie-wrap {
+    height: 320px;
+  }
+}

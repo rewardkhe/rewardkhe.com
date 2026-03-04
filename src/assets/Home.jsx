@@ -48,27 +48,25 @@ export function Home() {
                 <div className="intro-2">
                     <h3> Personal Projects</h3>
                     <div className="carousel">
-                        <Link to="work/Tic-Tac-Toe">  <div> <h3>Tic Tac Toe</h3> <img src='/ttt5.png' /><p>Classic javascript multiplayer game</p></div> </Link>
-                        <Link to="work/Compound-Visualiser">  <div> <h3>Compound Visualiser</h3> <img src='/compound-visualiser3.jpg' /> <p>See how your savings can grow over time</p></div> </Link>
-                        <Link to="work/Expense-Calculator">  <div> <h3>Expenses Calculator</h3><img src='/expenses-calculator.png' /> <p>Analyse your expenses on a weekly, fortnightly, monthly and quarterly basis</p></div> </Link>
-                        <Link to="work/Web-Socket-App">  <div> <h3>Websocket app</h3> <img src='/chat-websocket.png' /><p>Real time interactive chat app</p></div> </Link>
-                        <Link to="work/Countdown">  <div> <h3>Countdddown app</h3> <img src='/countdown.png' /><p>Countdown app to prevent you sidetracking</p></div> </Link>
+                        <Link to="work/Tic-Tac-Toe">  <div> <h3>Tic Tac Toe</h3> <img className="thumb-png" src='/ttt5.png' /><p>Classic javascript multiplayer game</p></div> </Link>
+                        <Link to="work/Compound-Visualiser">  <div> <h3>Compound Visualiser</h3> <img img className="thumb-png" src='/compound-visualiser3.jpg' /> <p>See how your savings can grow over time</p></div> </Link>
+                        <Link to="work/Expense-Calculator">  <div> <h3>Expenses Calculator</h3><img className="thumb-png" src='/expenses-calculator.png' /> <p>Analyse your expenses on a weekly, fortnightly, monthly and quarterly basis</p></div> </Link>
+                        <Link to="work/Web-Socket-App">  <div> <h3>Websocket app</h3> <img className="thumb-png" src='/chat-websocket.png' /><p>Real time interactive chat app</p></div> </Link>
+                        <Link to="work/Countdown">  <div> <h3>Countdddown app</h3> <img className="thumb-png" src='/countdown.png' /><p>Countdown app to prevent you sidetracking</p></div> </Link>
                         {/* <Link to="work/Calendar">  <div> <h3>Calendar</h3> <img src='/calendar.png' /><p>Calendar to see all the months continuously with week numbers</p></div> </Link> */}
                         <a href="/work/calendar/" target="_blank" rel="noopener noreferrer">
                             <div>
                                 <h3>Calendar</h3>
-                                <img src='/calendar.png' />
+                                <img className="thumb-png" src='/calendar.png' />
                                 <p>Calendar to see all the months continuously with week numbers</p>
                             </div>
                         </a>
-
-                        {/* <Link to="work/Flatmates-Listing-Tracker">  <div> <h3>Flatmates listing tracker</h3><img src='/placeholder-square.png' /> <p>Receive all new accommodation listings directly to your inbox</p></div> </Link> */}
-                        {/* <Link to="work/First-Glance"> <div> <h3> First Glance</h3> <img src='/placeholder-square.png' /> <p>Gives you information about stocks, weather & exchange rates</p></div> </Link> */}
-                        {/* <Link to="work/Sudoku-Solver">  <div> <h3>Sudoku Buddy</h3> <img src='/placeholder-square.png' /><p>Sudoku buddy can either provide a hint or solve the puzzle for you  </p></div> </Link> */}
-                        {/* <Link to = "work/Xero-Mate">  <div> <h3>Xero Mate</h3> <img src = '/xeromate.png'/><p>Custom Data visualisation app that uses Xero API made for Pilkadaris Advisory.   </p></div> </Link> */}
-
-
                     </div>
+
+                            {/* <Link to="work/Flatmates-Listing-Tracker">  <div> <h3>Flatmates listing tracker</h3><img src='/placeholder-square.png' /> <p>Receive all new accommodation listings directly to your inbox</p></div> </Link> */}
+                            {/* <Link to="work/First-Glance"> <div> <h3> First Glance</h3> <img src='/placeholder-square.png' /> <p>Gives you information about stocks, weather & exchange rates</p></div> </Link> */}
+                            {/* <Link to="work/Sudoku-Solver">  <div> <h3>Sudoku Buddy</h3> <img src='/placeholder-square.png' /><p>Sudoku buddy can either provide a hint or solve the puzzle for you  </p></div> </Link> */}
+                            {/* <Link to = "work/Xero-Mate">  <div> <h3>Xero Mate</h3> <img src = '/xeromate.png'/><p>Custom Data visualisation app that uses Xero API made for Pilkadaris Advisory.   </p></div> </Link> */}
 
                     {/* <div className="intro-4">
                         <h3> <br /> What I'm up to:</h3>

@@ -3,16 +3,18 @@ h2{
     text-align: center;
     margin: 20px;
     font-size: 2em;
+    color: var(--text);
 }
 
 .cell{
     width: 75px;
     height: 75px;
-    border: 2px solid;
-    box-shadow: 0 0 0 2px;
+    border: 2px solid var(--text);
+    box-shadow: 0 0 0 2px var(--text);
     line-height: 75px;
     font-size: 50px;
     cursor: pointer;
+    color: var(--text);
 }
 #gameContainer{
     /* font-family: cursive; */
@@ -24,14 +26,72 @@ h2{
     grid-template-columns: repeat(3, auto);
     width: 225px;
     margin: auto;
+    position: relative;
     /* color: aliceblue; */
 } 
+
+.win-line {
+    position: absolute;
+    height: 4px;
+    background-color: #111111;
+    transform-origin: 0 50%;
+    transform: translateY(-50%) rotate(var(--line-angle));
+    clip-path: inset(0 100% 0 0);
+    animation: draw-win-line 280ms ease-out forwards;
+    border-radius: 2px;
+    pointer-events: none;
+    z-index: 10;
+}
+
+:root[data-theme='dark'] .win-line {
+    background-color: #ffffff;
+}
+
+@keyframes draw-win-line {
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+.confetti-layer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100vh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.confetti-piece {
+    position: absolute;
+    bottom: -12px;
+    width: var(--w, 10px);
+    height: var(--h, 20px);
+    opacity: 0;
+    border-radius: 2px;
+    animation: confetti-burst var(--dur, 1200ms) ease-out var(--delay, 0ms) forwards;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+}
+
+@keyframes confetti-burst {
+    0% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+    100% {
+        opacity: 0;
+        transform: translate3d(var(--dx, 0), calc(-1 * var(--dy, 320px)), 0) rotate(var(--rot, 0deg));
+    }
+}
 
 #statusText{
     font-size: 2em;
     font-weight: bolder;
     font-family: cursive;
     margin: 20px;
+    color: var(--text);
 }
 
 /* button{
@@ -47,6 +107,3 @@ h2{
 button:hover{
         background-color: #ff2121;
 } */
-
-
-

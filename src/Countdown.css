@@ -1,6 +1,7 @@
 /* Apply black background to the Countdown page only */
 .countdown-container {
-  background-color: #ffffff;
+  background-color: var(--bg);
+  color: var(--text);
   /* color: #00FF00;  */
   font-family: Arial, sans-serif;
   margin: 0;
@@ -33,10 +34,9 @@
 
 /* Input fields style */
 .countdown-container input {
-  font-size: large;
-  padding: 10px 24px;
-  color: #888383;
-  background-color: #e8eaec; /* Soft green */
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
   padding: 10px;
   margin: 10px 0;
   border-radius: 5px;
@@ -45,11 +45,9 @@
 
 /* Buttons style */
 .countdown-container button {
-  font-size: large;
-  padding: 10px 24px;
-  color: #888383;
-  background-color: #e8eaec; /* Soft green */
-  border: none;
+  color: var(--button-text);
+  background-color: var(--button-bg);
+  border: 1px solid var(--border);
   
   cursor: pointer;
   border-radius: 5px;
@@ -58,7 +56,7 @@
 
 /* Button hover effect */
 .countdown-container button:hover {
-  background-color: #d8fcff;}
+  background-color: var(--button-hover);}
 
 .countdown-container hr {
   /* border-color: #00FF00; */
@@ -72,7 +70,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: #000000;
+  background-color: var(--bg);
   /* color: #00FF00; */
   display: flex;
   justify-content: center;

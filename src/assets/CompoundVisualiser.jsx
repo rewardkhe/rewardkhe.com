@@ -28,7 +28,7 @@ export function CompoundVisualiser() {
 
   return (
     <div>
-      <h3>Compound Interest Visualiser💸</h3>
+      <h2>Compound Interest Visualiser💸</h2>
 
       <label className="input-row">
         Number of Years:
@@ -110,7 +110,7 @@ export function CompoundVisualiser() {
                   <div className="custom-tooltip">
                     <p>{`Year: ${sortedPayload[0]?.payload.year}`}</p>
                     {sortedPayload.map((entry, index) => (
-                      <p key={index} style={{ color: entry.color }}>
+                      <p key={index} style={{ color: 'var(--chart-tooltip-series-text)' }}>
                         {`Saving ${entry.name.slice(-1)}: $${entry.value.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}`}
                       </p>
                     ))}
@@ -125,7 +125,7 @@ export function CompoundVisualiser() {
             <Line
               type="basis"
               dataKey={`saving${index + 1}`}
-              stroke="#0000FF"
+              stroke="var(--chart-line)"
               key={index}
             />
           ))}
