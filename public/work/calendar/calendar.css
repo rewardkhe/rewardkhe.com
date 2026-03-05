@@ -55,10 +55,19 @@ html, body {
     left: 0;
     right: 0;
     height: 38px;
-    padding: 5px 12px;
+    padding: 5px 8vw;
     top: 0;
-    border-bottom: 2px solid var(--border);
+    position: fixed;
     z-index: 1000;
+}
+
+#header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 7.5%;
+    width: 85%;
+    border-bottom: 2px solid var(--border);
 }
 
 #header-left,

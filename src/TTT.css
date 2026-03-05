@@ -94,6 +94,16 @@ h2{
     color: var(--text);
 }
 
+.ttt-animal {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: var(--ttt-footer-offset, 56px);
+    margin: 0;
+    pointer-events: none;
+    z-index: 900;
+}
+
 /* button{
     font-size: large;
     padding: 5px 20px;

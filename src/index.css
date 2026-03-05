@@ -67,13 +67,16 @@ body {
   background-color: var(--bg);
   color: var(--text);
   min-width: 320px;
-  min-height: 50vh;
+  /* min-height: 50vh; */
 }
 
 h1 {
   font-size: 3.2em;
 }
 
+ol {
+    margin-top: 0px;
+}
 p,
 li,
 h2,
@@ -191,10 +194,10 @@ hr {
 }
 
 .intro {
-  height: 100vh;
+  /* height: 100vh; */
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
-  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+  /* grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr; */
   text-align: start;
   overflow-y: scroll;
   -ms-overflow-style: none;
@@ -228,8 +231,8 @@ hr {
   grid-column-end: 6;
   grid-row-start: 2;
   grid-row-end: auto;
-  margin-top: 2em;
-  margin-bottom: 20vh;
+  margin-top: 1em;
+  margin-bottom: 1em;
   min-width: fit-content;
 }
 
@@ -252,6 +255,10 @@ hr {
 
 
 :root[data-theme='dark'] .thumb-png {
+  filter: invert(0.92) hue-rotate(180deg) brightness(0.92) contrast(1.05);
+}
+
+:root[data-theme='dark'] .animal video {
   filter: invert(0.92) hue-rotate(180deg) brightness(0.92) contrast(1.05);
 }
 

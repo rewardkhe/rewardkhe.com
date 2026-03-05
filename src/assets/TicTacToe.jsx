@@ -128,6 +128,22 @@ export function TicTacToe() {
     };
   }, []);
 
+  useEffect(() => {
+    const syncFooterOffset = () => {
+      const footer = document.querySelector('footer');
+      const footerHeight = footer ? footer.offsetHeight : 0;
+      document.documentElement.style.setProperty('--ttt-footer-offset', `${footerHeight}px`);
+    };
+
+    syncFooterOffset();
+    window.addEventListener('resize', syncFooterOffset);
+
+    return () => {
+      window.removeEventListener('resize', syncFooterOffset);
+      document.documentElement.style.removeProperty('--ttt-footer-offset');
+    };
+  }, []);
+
   // Change the current player
   const changePlayer = () => {
     setCurrentPlayer(currentPlayer === 'X' ? 'O' : 'X');
@@ -168,6 +184,6 @@ export function TicTacToe() {
           <span key={piece.id} className="confetti-piece" style={piece.style} />
         ))}
       </div>
-    </>
+      <div className='animal ttt-animal'><div> <video width="50px" height="auto" muted autoPlay loop playsInline> <source src = "/f(1).mp4" type="video/mp4"/> </video> </div> <div> <video width="60px" height="auto" muted autoPlay loop playsInline> <source src = "/f(2).mp4" type="video/mp4"/> </video> </div> <div> <video width="80px" height="auto" muted autoPlay loop playsInline> <source src = "/f(3).mp4" type="video/mp4"/> </video> </div> <div> <video width="70px" height="auto" muted autoPlay loop playsInline> <source src = "/f(4).mp4" type="video/mp4"/> </video> </div> <div> <video width="80px" height="auto" muted autoPlay loop playsInline> <source src = "/f(5).mp4" type="video/mp4"/> </video> </div> <div> <video width="30px" height="auto" muted autoPlay loop playsInline> <source src = "/f(6).mp4" type="video/mp4"/> </video> </div> </div></>
   );
 }
