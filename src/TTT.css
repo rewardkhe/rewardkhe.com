@@ -1,5 +1,6 @@
-h2{
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wdth,wght@75..100,400..700&display=swap');
+#gameContainerh2{
+    font-family: "DynaPuff", system-ui;
     text-align: center;
     margin: 20px;
     font-size: 2em;
@@ -15,9 +16,10 @@ h2{
     font-size: 50px;
     cursor: pointer;
     color: var(--text);
+    font-family: DynaPuff, system-ui;
 }
 #gameContainer{
-    /* font-family: cursive; */
+    font-family: "DynaPuff", system-ui;
     text-align: center;
     padding: 5%;
 }
@@ -27,6 +29,7 @@ h2{
     width: 225px;
     margin: auto;
     position: relative;
+
     /* color: aliceblue; */
 } 
 
@@ -89,10 +92,12 @@ h2{
 #statusText{
     font-size: 2em;
     font-weight: bolder;
-    font-family: cursive;
+    font-family: "DynaPuff", system-ui;
     margin: 20px;
     color: var(--text);
 }
+
+
 
 .ttt-animal {
     position: fixed;
@@ -103,17 +108,3 @@ h2{
     pointer-events: none;
     z-index: 900;
 }
-
-/* button{
-    font-size: large;
-    padding: 5px 20px;
-    color: rgb(255, 255, 255);
-    background-color: #327e53;
-    border: solid;
-      transition-duration: 0.4s;
-  cursor: pointer;
-}
-
-button:hover{
-        background-color: #ff2121;
-} */

@@ -1,9 +1,14 @@
+import { useLocation } from 'react-router-dom'
+
 export function Footer() {
+    const { pathname } = useLocation()
+    const isTicTacToePage = pathname.toLowerCase() === '/work/tic-tac-toe'
+
     return (
         <>
 
             <footer>
-                <hr style={{ width: '85%', margin: '0 auto' }} />
+                <hr style={{ width: isTicTacToePage ? '100%' : '85%', margin: '0 auto' }} />
 
                 {/* <p>This page has been accessed <img src="http://stuff.mit.edu/cgi/counter/rewardkhe"/> times since February 15, 2024 at an average rate of at least <img src="http://stuff.mit.edu/cgi/perday/rewardkhe"/> hits per day</p> */}
                 <div className="contact">

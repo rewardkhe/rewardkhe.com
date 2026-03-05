@@ -9,7 +9,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh; /* Full screen height */
+  height: 80vh; /* Full screen height */
   flex-direction: column; /* Stack items vertically */}
 
 /* Center content within Countdown component */
@@ -83,6 +83,4 @@
   width: 300px; 
 }
 
-/* .countdown-container .countdown-hours-input {
-  width: 300px; 
-} */
+
