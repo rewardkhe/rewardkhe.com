@@ -12,6 +12,7 @@ import { TicTacToe } from './assets/TicTacToe'
 import { WebSocketApp } from './assets/WebSocketApp'
 import { XeroMate } from './assets/XeroMate'
 import { Countdown } from './assets/Countdown'
+import { WeatherApp } from './assets/WeatherApp'
 // import CalendarWeek from './assets/Calendar'
 
 import { Footer } from './assets/Footer'
@@ -66,6 +67,7 @@ function App() {
             <Route path="/work/web-socket-app" element={<WebSocketApp />} />
             <Route path="/work/Xero-Mate" element={<XeroMate />} />
             <Route path="/work/Countdown" element={<Countdown />} />
+            <Route path="/work/weather-app" element={<WeatherApp />} />
             {/* <Route path="/work/Calendar" element={<CalendarWeek />} /> */}
             <Route path="*" element={<NotFound />} />
          </Routes>

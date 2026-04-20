@@ -27,7 +27,7 @@ export function CompoundVisualiser() {
   }; ``
 
   return (
-    <div>
+    <div className="compound-visualiser">
       <h2>Compound Interest Visualiser💸</h2>
 
       <label className="input-row">

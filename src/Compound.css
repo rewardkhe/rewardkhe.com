@@ -7,31 +7,31 @@
 } */
 
 
- .input-row {
+.compound-visualiser .input-row {
   display: flex;
   align-items: center;
   margin-bottom: 10px;
 } 
 
-label {
+.compound-visualiser label {
   margin-right: 2em;
   font-weight: 700;
 } 
 
 
-.input-field {
+.compound-visualiser .input-field {
   border: 1px solid #ccc;
   /* border-radius: 3px; */
   width: 5em;}
 
-input[type=text] {
+.compound-visualiser input[type=text] {
   max-width: 10em;
   padding: 5px 2px;
   margin: 2px 3px;
   box-sizing: border-box;
 }
 
-.custom-tooltip {
+.compound-visualiser .custom-tooltip {
   background-color: var(--card);
   color: var(--text);
   padding: 10px;
@@ -39,30 +39,30 @@ input[type=text] {
   border-radius: 5px;
 }
 
-.custom-tooltip p {
+.compound-visualiser .custom-tooltip p {
   margin: 0;
   padding: 5px;
   transition: background-color 0.01s ease; /* Smooth hover transition */
 }
 
-.custom-tooltip p:hover {
+.compound-visualiser .custom-tooltip p:hover {
   background-color: var(--surface);
 }
 
 
-.input-row {
+.compound-visualiser .input-row {
   display: flex;
   align-items: center;
   justify-content: center; /* Centers the items horizontally */
   margin-bottom: 10px; /* Adjust spacing as needed */
 }
 
-input:focus {
+.compound-visualiser input:focus {
   border-color: var(--accent);
   box-shadow: 0 0 5px rgba(178, 187, 189, 0.8); /* Soft glow on focus */
 }
 
-input::placeholder {
+.compound-visualiser input::placeholder {
   color: #aaa; /* Subtle placeholder color */
   font-style: italic;
 }
