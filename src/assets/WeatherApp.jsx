@@ -643,6 +643,7 @@ export function WeatherApp() {
               value={23 - selectedStep}
               onChange={(event) => setSelectedStep(23 - Number(event.target.value))}
             />
+            <span className="weather-slider-current-marker" aria-hidden="true" />
             <div className="weather-slider-months">
               {MONTHS.map((month, index) => (
                 <span key={month} className={index * 2 === selectedStep || index * 2 + 1 === selectedStep ? 'weather-slider-month-active' : ''}>

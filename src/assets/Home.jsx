@@ -53,6 +53,12 @@ export function Home() {
                         <Link to="work/Expense-Calculator">  <div> <h3>Expenses Calculator</h3><img className="thumb-png" src='/expenses-calculator.png' /> <p>Analyse your expenses on a weekly, fortnightly, monthly and quarterly basis</p></div> </Link>
                         <Link to="work/Countdown">  <div> <h3>Countdddown app</h3> <img className="thumb-png" src='/countdown.png' /><p>Countdown app to prevent you sidetracking</p></div> </Link>
                         <Link to="work/weather-app">  <div> <h3>Weather App</h3> <img className="thumb-png" src='/weather-app.png' /><p>Compare weather across different cities with a time period slider.</p></div> </Link>
+                        <a href="/PracticeTyping/">
+                            <div>
+                                <h3>Practice Typing</h3>
+                                <p>A focused typing practice app with progress tracking.</p>
+                            </div>
+                        </a>
                         {/* <Link to="work/Calendar">  <div> <h3>Calendar</h3> <img src='/calendar.png' /><p>Calendar to see all the months continuously with week numbers</p></div> </Link> */}
                         <a href="/work/calendar/" target="_blank" rel="noopener noreferrer">
                             <div>

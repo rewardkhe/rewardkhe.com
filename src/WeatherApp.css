@@ -443,6 +443,40 @@
   writing-mode: vertical-lr;
   direction: rtl;
   accent-color: var(--weather-accent);
+  appearance: none;
+  background: var(--weather-border);
+  border-radius: 999px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.weather-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 0;
+  height: 0;
+}
+
+.weather-slider::-moz-range-thumb {
+  width: 0;
+  height: 0;
+  border: 0;
+}
+
+.weather-slider-current-marker {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  justify-self: center;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-top: calc(0.35rem + (var(--slider-progress) * 16.1rem));
+  border: 2px solid var(--weather-surface);
+  border-radius: 50%;
+  background: var(--weather-accent);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+  transform: translateY(-50%);
+  z-index: 2;
 }
 
 .weather-slider-months {
@@ -512,6 +546,7 @@
     margin: 0;
     writing-mode: horizontal-tb;
     direction: ltr;
+    background: var(--weather-border);
   }
 
   .weather-slider-months {
@@ -519,6 +554,19 @@
     gap: 0.35rem;
     margin-top: 0.55rem;
     text-align: center;
+  }
+
+  .weather-slider-current-marker {
+    position: absolute;
+    left: calc(0.95rem + (var(--slider-progress) * (100% - 1.9rem)));
+    top: 5.35rem;
+    grid-column: auto;
+    grid-row: auto;
+    width: 0.8rem;
+    height: 0.8rem;
+    margin-top: 0;
+    margin-left: -0.4rem;
+    transform: none;
   }
 }
 
